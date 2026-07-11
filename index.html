@@ -26,17 +26,10 @@
 <meta name="twitter:description" content="سلسلة تعليمية مجانية باللغة العربية لتعلم أساسيات البرمجة بلغة Python خطوة بخطوة." />
 <meta name="twitter:image" content="assets/images/og-cover.svg" />
 
-<!-- ============== Favicon و Manifest (PWA) ============== -->
+<!-- ============== Favicon و Manifest ============== -->
 <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
-<link rel="manifest" href="manifest.json" />
+<link rel="manifest" href="assets/icons/site.webmanifest" />
 <meta name="theme-color" content="#306998" />
-
-<!-- دعم "إضافة إلى الشاشة الرئيسية" على أجهزة iOS / Safari -->
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
-<meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<meta name="apple-mobile-web-app-title" content="تعلم بايثون" />
-<meta name="mobile-web-app-capable" content="yes" />
 
 <!-- ============== خطوط Google Fonts (Cairo + Tajawal) ============== -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -59,7 +52,8 @@
   "isAccessibleForFree": true
 }
 </script>
-
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -88,13 +82,24 @@
       <a href="#lessons">الدروس</a>
       <a href="#about">حول السلسلة</a>
     </nav>
+    <div class="social-links">
+    <a href="https://www.facebook.com/profile.php?id=100076381110945"
+       target="_blank" title="Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+        <span>مبادئ أولية إعلام آلي</span>
+    </a>
+
+    <a href="https://instagram.com/prof.i3lam_ali"
+       target="_blank" title="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+        <span>prof.i3lam_ali</span>
+    </a>
+</div>
     <div class="nav-actions">
-      <button class="install-btn" id="installBtn" hidden>
-        <span aria-hidden="true">⬇️</span> تثبيت التطبيق
-      </button>
       <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي/النهاري" title="الوضع الليلي">🌙</button>
     </div>
   </div>
+</div>
 </header>
 
 <main id="main-content">
@@ -215,15 +220,6 @@
     <p class="footer-copy">© 2026 جميع الحقوق محفوظة — تعلم أساسيات البرمجة بلغة Python</p>
   </div>
 </footer>
-
-<!-- ============== شريط إرشادات التثبيت لأجهزة iOS (Safari لا يدعم زر التثبيت التلقائي) ============== -->
-<div class="ios-install-banner" id="iosInstallBanner" hidden>
-  <div class="ios-install-content">
-    <span class="ios-install-icon">📲</span>
-    <p>لتثبيت التطبيق على شاشتك الرئيسية: اضغط زر المشاركة <strong>⬆️</strong> أسفل الشاشة، ثم اختر <strong>"إضافة إلى الشاشة الرئيسية"</strong>.</p>
-    <button id="closeIosBanner" aria-label="إغلاق">✕</button>
-  </div>
-</div>
 
 <!-- ============== ملفات الجافاسكريبت ============== -->
 <script src="config.js"></script>
