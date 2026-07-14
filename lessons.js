@@ -283,7 +283,7 @@ print(f"اسمي {name} وعمري {age} سنة")`,
       },
       {
         code: `price = 49.5
-print(f"السعر النهائي: {price:.2f} درهم")  # السعر النهائي: 49.50 درهم`,
+print(f"السعر النهائي: {price:.2f} دج")  # السعر النهائي: 49.50 دج`,
         explain: "استخدام صيغة تنسيق داخل f-string لعرض السعر بمنزلتين عشريتين بالضبط.",
       },
     ],
@@ -296,10 +296,10 @@ print(f"السعر النهائي: {price:.2f} درهم")  # السعر النه
       "استخدام + لدمج نص برقم مباشرة بدل f-string، وهذا يسبب خطأ TypeError إن لم يُحوَّل الرقم إلى نص أولاً.",
     ],
     exercise:
-      "أنشئ متغيرين لاسم منتج وسعره، واطبع جملة باستخدام f-string تقول: 'سعر [المنتج] هو [السعر] درهم'.",
+      "أنشئ متغيرين لاسم منتج وسعره، واطبع جملة باستخدام f-string تقول: 'سعر [المنتج] هو [السعر] دج'.",
     solution: `product = "كتاب"
 price = 45
-print(f"سعر {product} هو {price} درهم")`,
+print(f"سعر {product} هو {price} دج")`,
     challenge:
       "اطبع جدولاً بسيطاً من 3 أسطر لمنتجات وأسعارها باستخدام print وsep، بحيث يظهر كل منتج وسعره في نفس السطر مفصولين بعلامة |.",
     summary:
@@ -469,7 +469,7 @@ print(10 < age < 50)  # True — نفس معنى: age > 10 and age < 50`,
 result = 10 <= number <= 50
 print(result)`,
     challenge:
-      "اكتب برنامجاً يطلب سناً وجنسية (نص)، ويطبع True فقط إذا كان العمر أكبر من 18 والجنسية تساوي 'مغربية'.",
+      "اكتب برنامجاً يطلب سناً وجنسية (نص)، ويطبع True فقط إذا كان العمر أكبر من 18 والجنسية تساوي 'جزائرية'.",
     summary:
       "عمليات المقارنة تفحص العلاقة بين قيمتين، وعمليات المنطق (and, or, not) تسمح بدمج عدة شروط معاً لاتخاذ قرارات مركّبة أكثر دقة.",
   },
@@ -856,7 +856,7 @@ print(greet())  # يستخدم القيمة الافتراضية "صديقي" ت
     return f"{name}، {age} سنة، من {city}"
 
 print(describe(age=25, name="سمير"))
-print(describe("نور", 30, city="فاس"))`,
+print(describe("نور", 30, city="جيجل"))`,
         explain:
           "استخدام Keyword Arguments يسمح بتمرير القيم بأي ترتيب طالما تم ذكر اسم كل معامل صراحة عند الاستدعاء.",
       },
@@ -1133,7 +1133,7 @@ print(phone)  # غير متوفر — دون التسبب في خطأ`,
     "quantity": 10
 }
 
-print(f"{product['name']} سعره {product['price']} درهم والكمية المتوفرة {product['quantity']}")
+print(f"{product['name']} سعره {product['price']} دج والكمية المتوفرة {product['quantity']}")
 
 product["price"] = 220
 product["category"] = "إلكترونيات"
@@ -1628,11 +1628,11 @@ print(student2.name, student2.age)  # هدى 22`,
         self.author = author
         self.price = price
 
-book1 = Book("مبادئ البرمجة", "أحمد علي", 80)
-book2 = Book("عالم بايثون", "سارة يوسف", 65)
+book1 = Book("مبادئ البرمجة", "مبادئ أولية إعلام آلي", 80)
+book2 = Book("عالم بايثون", "prof.i3lam_ali", 65)
 
-print(f"{book1.title} بقلم {book1.author}، السعر: {book1.price} درهم")
-print(f"{book2.title} بقلم {book2.author}، السعر: {book2.price} درهم")`,
+print(f"{book1.title} بقلم {book1.author}، السعر: {book1.price} دج")
+print(f"{book2.title} بقلم {book2.author}، السعر: {book2.price} دج")`,
     challenge:
       "أضف دالة get_discounted_price(self, percent) داخل صنف Book تحسب وتُرجع السعر بعد خصم نسبة مئوية معينة.",
     summary:
@@ -1685,10 +1685,10 @@ account.withdraw(1000)`,
         self.price = price
 
     def __str__(self):
-        return f"{self.title} — {self.price} درهم"
+        return f"{self.title} — {self.price} دج"
 
 book1 = Book("عالم بايثون", 100)
-print(book1)  # عالم بايثون — 100 درهم`,
+print(book1)  # عالم بايثون — 100 دج`,
         explain: "استخدام __str__ لتحديد كيف يظهر الكائن نصياً عند طباعته مباشرة، بدل الشكل الافتراضي غير المفهوم.",
       },
     ],
@@ -1710,7 +1710,7 @@ print(book1)  # عالم بايثون — 100 درهم`,
     def apply_discount(self, percent):
         discount_amount = self.price * (percent / 100)
         self.price = self.price - discount_amount
-        print(f"السعر الجديد لـ {self.title} هو {self.price} درهم")
+        print(f"السعر الجديد لـ {self.title} هو {self.price} دج")
 
 book1 = Book("عالم بايثون", 100)
 book1.apply_discount(20)`,
